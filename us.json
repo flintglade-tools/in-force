@@ -2160,6 +2160,20 @@
    "from": "2027-01-01"
   },
   {
+   "id": "ui-wage-base-ia",
+   "name": "State unemployment tax applies to wages up to, Iowa",
+   "group": "State unemployment tax",
+   "unit": "usd",
+   "2026": 20400,
+   "2027": 21100,
+   "until": "2027-12-31",
+   "source": "State",
+   "source_url": "https://workforce.iowa.gov/announcement/2026-06-30/iowans-unemployment-benefits-increase-starting-july-5",
+   "source_words": "The taxable wage base for Calendar Year 2027 will be $21,100, up slightly from CY 2026",
+   "address": "https://flintglade.com/in-force/us/ui-wage-base-ia.txt",
+   "from": "2027-01-01"
+  },
+  {
    "id": "ui-wage-base-id",
    "name": "State unemployment tax applies to wages up to, Idaho",
    "group": "State unemployment tax",
