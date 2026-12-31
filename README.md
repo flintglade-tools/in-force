@@ -5,11 +5,10 @@ US tax, payroll, retirement, Social Security, Medicare, loan and minimum wage fi
 Every number also has an address that returns only the number and changes on the day the law does:
 
 ```
-$ curl https://flintglade.com/in-force/us/ss-wage-base.txt
-184500
+curl https://flintglade.com/in-force/us/ss-wage-base.txt
 ```
 
-From January 1, 2027 the same address returns `192300`.
+On December 31, 2026 that returns `184500`. From January 1, 2027 it returns `192300`.
 
 ## In a spreadsheet
 
