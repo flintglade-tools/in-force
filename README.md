@@ -1,4 +1,4 @@
-# US numbers in force
+# US Numbers in Force
 
 US tax, payroll, retirement, Social Security, Medicare, loan, state unemployment tax and minimum wage figures for 2026 and 2027. Each one links to the government document that sets it.
 
